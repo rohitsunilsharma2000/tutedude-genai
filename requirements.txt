@@ -7,5 +7,7 @@ python-dateutil
 pytz
 requests
 flask
+streamlit
+
 
  
