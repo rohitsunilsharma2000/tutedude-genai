@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": 101,
+    "product_name": "Notebook",
+    "category": "Stationery",
+    "price": 75,
+    "stock": 40
+  },
+  {
+    "product_id": 102,
+    "product_name": "Pen",
+    "category": "Stationery",
+    "price": 15,
+    "stock": 100
+  },
+  {
+    "product_id": 103,
+    "product_name": "Mouse",
+    "category": "Electronics",
+    "price": 550,
+    "stock": 25
+  },
+  {
+    "product_id": 104,
+    "product_name": "Keyboard",
+    "category": "Electronics",
+    "price": 900,
+    "stock": 12
+  },
+  {
+    "product_id": 105,
+    "product_name": "Water Bottle",
+    "category": "Accessories",
+    "price": 250,
+    "stock": 35
+  }
+]
